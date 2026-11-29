@@ -1,1 +1,0 @@
-import{M as e,Zt as t,nn as n}from"./index-BLWSlDFy.js";function r(r){let[i,a]=n(void 0);return t(()=>{let t=!0;return a(void 0),e(r).then(e=>t&&a(e)).catch(()=>t&&a(null)),()=>{t=!1}},[r]),i}var i={article:`QIG1YW_article`,"bloom-fade-in":`QIG1YW_bloom-fade-in`,from:`QIG1YW_from`,hint:`QIG1YW_hint`,part:`QIG1YW_part`,rule:`QIG1YW_rule`};export{r as n,i as t};

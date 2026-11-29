@@ -1,0 +1,2 @@
+import{Gt as e}from"./index-C5lubpgo.js";function t(){return!1}var n={herName:`Сарангэрэл`,fromName:`Бат`,letter:``,marginNotes:{home:`Бидний гэр
+чамтай л дулаахан.`,love:`Чамайг.`}};function r(){return t()?n:e}export{r as n,t};
