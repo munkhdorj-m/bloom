@@ -1,0 +1,1 @@
+function e(e,t,n){let r=0,i=-1/0;return(a=Date.now())=>(r=a-i>t?1:r+1,i=a,r>=e?(r=0,i=-1/0,n(),e):r)}export{e as t};

@@ -1,0 +1,1 @@
+var e=e=>e.k===`choice`||e.k===`pairs`||e.k===`bank`||e.k===`type`||e.k===`sort`||e.k===`speak`||e.k===`write`;export{e as t};
